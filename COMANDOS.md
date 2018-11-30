@@ -3,4 +3,3 @@
 * **AIMBOT**		_(KEY_F3)_
 * **AIMASSIST**		_(KEY_F4)_
 * **RAPIDFIRE**		_(KEY_F5)_
-* **PUMPSMG**		_(KEY_F6)_
